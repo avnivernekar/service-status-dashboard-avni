@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf2f8;
+    color: #17263e;
+    padding: 20px;
+}
+
+.dashboard {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #f5f8fc;
+    border: 1px solid #b9cce4;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* HEADER */
+
+header {
+    background: #18283f;
+    color: white;
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #d3ddec;
+    font-size: 14px;
+}
+
+.release {
+    background: #344e74;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 7px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* MAIN */
+
+main {
+    padding: 20px 25px;
+}
+
+/* ALERT */
+
+.alert {
+    background: #fff3d9;
+    border: 1px solid #f2b84b;
+    color: #7a4300;
+    padding: 12px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+/* STATUS SUMMARY */
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.count {
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.count strong {
+    font-size: 24px;
+    margin-right: 5px;
+}
+
+.operational {
+    background: #e2f5eb;
+    color: #086444;
+}
+
+.degraded {
+    background: #fff2d8;
+    color: #915000;
+}
+
+.outage {
+    background: #fde8ed;
+    color: #a7193d;
+}
+
+/* CARDS */
+
+.card {
+    background: white;
+    border: 1px solid #cbd8e8;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+/* FILTER */
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.filter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+select,
+textarea {
+    width: 100%;
+    border: 1px solid #9fb4d2;
+    border-radius: 4px;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #17263e;
+}
+
+.filter select {
+    width: 150px;
+}
+
+/* TABLE */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    background: #eaf0f7;
+    text-align: left;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+td:first-child {
+    font-weight: bold;
+}
+
+/* STATUS BADGES */
+
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge.Operational {
+    background: #e2f5eb;
+    color: #086444;
+}
+
+.badge.Degraded {
+    background: #fff2d8;
+    color: #915000;
+}
+
+.badge.Outage {
+    background: #fde8ed;
+    color: #a7193d;
+}
+
+/* INCIDENT FORM */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 85px;
+}
+
+button {
+    background: #24518f;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #173c70;
+}
+
+button:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #f0a52b;
+    outline-offset: 2px;
+}
+
+/* VALIDATION */
+
+.error {
+    color: #bd1737;
+    font-size: 12px;
+}
+
+#form-message {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.success {
+    color: #087348;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .filter {
+        flex-wrap: wrap;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        min-width: 480px;
+    }
+}
