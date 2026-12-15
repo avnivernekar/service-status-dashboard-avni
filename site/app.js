@@ -36,6 +36,21 @@ function displayServices(filter = "All statuses") {
            service.status === filter;
   });
 
+  // SHOW MESSAGE WHEN NO SERVICES MATCH
+  if (filteredServices.length === 0) {
+
+    const row = document.createElement("tr");
+    const cell = document.createElement("td");
+
+    cell.colSpan = 3;
+    cell.textContent = "No services match this status.";
+
+    row.appendChild(cell);
+    serviceTable.appendChild(row);
+
+    return;
+  }
+
   filteredServices.forEach(service => {
 
     const row = document.createElement("tr");
