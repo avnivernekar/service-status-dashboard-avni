@@ -85,12 +85,14 @@ Screenshots collected:
 - Run 3 successful workflow
 - Live dashboard
 - Successful incident submission
+- Deployment Evidence:
+- Release v2 deployment: Workflow Run #13
+- Validation: Passed
+- Deployment: Passed
+- Duration: 27 seconds
+- Final website displays Release v2
 
 ## 9. Conclusion
-Successfully implemented a Service Status
-Dashboard with an automated CI/CD pipeline
-using GitHub Actions and GitHub Pages.
-
 The assignment demonstrates automated
 validation, deployment failure prevention,
 successful recovery, and functional testing.
