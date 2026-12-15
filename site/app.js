@@ -15,6 +15,11 @@ const services = [
     status: "Outage",
     update: "Email notifications are temporarily unavailable."
   }
+  {
+  name: "Payments API",
+  status: "Operational",
+  update: "Payment confirmations are back to normal."
+},
 ];
 
 // HTML ELEMENTS
