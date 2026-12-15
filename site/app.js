@@ -1,4 +1,4 @@
-// SERVICE DATA
+// SERVICE DATA - RELEASE V2
 const services = [
   {
     name: "Employee Portal",
@@ -7,19 +7,14 @@ const services = [
   },
   {
     name: "Payments API",
-    status: "Degraded",
-    update: "Payment confirmations may take longer than usual."
+    status: "Operational",
+    update: "Payment confirmations are back to normal."
   },
   {
     name: "Notification Service",
     status: "Outage",
     update: "Email notifications are temporarily unavailable."
   }
-  {
-  name: "Payments API",
-  status: "Operational",
-  update: "Payment confirmations are back to normal."
-},
 ];
 
 // HTML ELEMENTS
